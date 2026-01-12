@@ -50,7 +50,7 @@ body {
 #hello h4 {
   color: var(--purple);
   margin: 0;
-  font-size: 4vh;
+  font-size: 3,5vh;
 }
 
 /* Clock */
